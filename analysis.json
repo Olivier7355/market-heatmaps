@@ -1,0 +1,208 @@
+{
+ "version": 1,
+ "updated": "2027-01-01T12:42:20+01:00",
+ "source": "DailyForex",
+ "articles": [
+  {
+   "asset": "EURUSD",
+   "title": "EUR/USD Forecast: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
+   "date": "2026-12-31",
+   "time": "10:30",
+   "kind": "Daily forecast",
+   "view": "bearish",
+   "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/eurusd-forex-forecast-31-december-2026/253390",
+   "main": [
+    "The writer stays bearish on the euro.",
+    "He would sell rallies, not buy dips.",
+    "He says the market is looking at 1.05 again."
+   ],
+   "why": [
+    "Fed seen raising rates next year",
+    "Euro zone money growth slowed to 2.9%",
+    "Euro zone inflation at 3.7%, led by energy",
+    "Euro zone activity starts to slow"
+   ],
+   "watch": [
+    "Fed meeting minutes: may move the market",
+    "1.05: the level the market now looks at"
+   ],
+   "levels": [
+    {
+     "label": "Tested",
+     "value": "1.06"
+    },
+    {
+     "label": "Next level",
+     "value": "1.05"
+    }
+   ],
+   "plan": null
+  },
+  {
+   "asset": "SILVER",
+   "title": "Silver Price Forecast: Rising Real Yields Overshadow Supply Deficit Heading Into 2027",
+   "date": "2026-12-31",
+   "time": "10:00",
+   "kind": "Daily forecast",
+   "view": "neutral",
+   "url": "",
+   "main": [],
+   "why": [],
+   "watch": [],
+   "levels": [],
+   "plan": null
+  },
+  {
+   "asset": "EURUSD",
+   "title": "EUR/USD Forex Signal: Euro Ends 2026 on the Defensive as Fed and ECB Paths Diverge",
+   "date": "2026-12-31",
+   "time": "09:52",
+   "kind": "Signal",
+   "view": "neutral",
+   "url": "",
+   "main": [],
+   "why": [],
+   "watch": [],
+   "levels": [],
+   "plan": null
+  },
+  {
+   "asset": "BTC",
+   "title": "BTC/USD Signal: Ascending Triangle Points to More Bitcoin Upside",
+   "date": "2026-12-31",
+   "time": "09:01",
+   "kind": "Signal",
+   "view": "neutral",
+   "url": "",
+   "main": [],
+   "why": [],
+   "watch": [],
+   "levels": [],
+   "plan": null
+  },
+  {
+   "asset": "EURUSD",
+   "title": "EUR/USD Remains Near Recent Lows as New Year's Eve Trading Brings Hidden Risks",
+   "date": "2026-12-31",
+   "time": "08:00",
+   "kind": "Daily forecast",
+   "view": "neutral",
+   "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/eurusd-forecast-31-december-2026/253358",
+   "main": [
+    "The writer says to stay out of the thin holiday market.",
+    "He would wait for normal volume next week.",
+    "A move lower is possible, but big targets may cost money."
+   ],
+   "why": [
+    "Thin New Year's Eve trading",
+    "Wide spreads, banks close early",
+    "Strong US dollar on Fed rate worries",
+    "Price stuck under 1.06200 for days"
+   ],
+   "watch": [
+    "Near 1.059850: Wednesday's low may be tested again",
+    "Early next week: volume comes back"
+   ],
+   "levels": [
+    {
+     "label": "Resistance",
+     "value": "1.06250"
+    },
+    {
+     "label": "Support",
+     "value": "1.06050"
+    },
+    {
+     "label": "High target",
+     "value": "1.06400"
+    },
+    {
+     "label": "Low target",
+     "value": "1.05910"
+    },
+    {
+     "label": "Wednesday low",
+     "value": "1.059850"
+    }
+   ],
+   "plan": null
+  },
+  {
+   "asset": "GOLD",
+   "title": "Gold Monthly Forecast: January 2027",
+   "date": "2026-12-31",
+   "time": "07:26",
+   "kind": "Monthly forecast",
+   "view": "neutral",
+   "url": "",
+   "main": [],
+   "why": [],
+   "watch": [],
+   "levels": [],
+   "plan": null
+  },
+  {
+   "asset": "GOLD",
+   "title": "Gold Tests Fresh Lows as Holiday Trading Clouds Its Bearish Outlook",
+   "date": "2026-12-31",
+   "time": "07:15",
+   "kind": "Daily forecast",
+   "view": "neutral",
+   "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/gold-forecast-31-december-2026/253359",
+   "main": [
+    "The writer sees gold in a downtrend, near $3,550.",
+    "He says not to open new trades in the thin holiday market.",
+    "He would wait for Monday or Tuesday, when trading is back."
+   ],
+   "why": [
+    "Thin holiday volume, long weekend",
+    "Strong US dollar mood",
+    "Weak buying, no real bounce",
+    "Big players away until next week"
+   ],
+   "watch": [
+    "Monday and Tuesday: trading returns, big moves possible",
+    "Thursday: fast moves, wide spreads",
+    "US dollar strength: does it go on",
+    "A change of mood is needed for a recovery"
+   ],
+   "levels": [
+    {
+     "label": "Price",
+     "value": "$3,550"
+    },
+    {
+     "label": "Resistance",
+     "value": "$3,585"
+    },
+    {
+     "label": "Support",
+     "value": "$3,535"
+    },
+    {
+     "label": "High target",
+     "value": "$3,640"
+    },
+    {
+     "label": "Low target",
+     "value": "$3,480"
+    }
+   ],
+   "plan": null
+  },
+  {
+   "asset": "GOLD",
+   "title": "Gold Price Forecast: Fed Tightening Threatens $3,500 Support",
+   "date": "2026-12-31",
+   "time": "04:26",
+   "kind": "Daily forecast",
+   "view": "neutral",
+   "url": "",
+   "main": [],
+   "why": [],
+   "watch": [],
+   "levels": [],
+   "plan": null
+  }
+ ]
+}
