@@ -1,0 +1,272 @@
+{
+ "version": 1,
+ "updated": "2027-01-01T14:48:51+01:00",
+ "assets": {
+  "GOLD": {
+   "updated": "2027-01-01T14:48:51+01:00",
+   "direction": "down",
+   "red_share": 87,
+   "price": "$3,557",
+   "change": "+0.9%",
+   "note": "Updated before the US open",
+   "gauges": [],
+   "themes": [
+    {
+     "title": "Fed points to more hikes",
+     "sub": "85% odds of a January hike (CME FedWatch)",
+     "why": "Fed minutes: almost all officials expect more rate rises. The rate is 4.00-4.25% now. Higher rates hurt gold, which pays no interest.",
+     "direction": "down",
+     "weight": 9,
+     "strength": 4
+    },
+    {
+     "title": "Dollar still above 104.6",
+     "sub": "DXY 107.45, a 22-month high",
+     "why": "The dollar index is up about 9% in a year. A strong dollar makes gold cost more for buyers outside the US.",
+     "direction": "down",
+     "weight": 8,
+     "strength": 4
+    },
+    {
+     "title": "10-year yield above 5%",
+     "sub": "US 10-year yield 5.06%",
+     "why": "Bonds pay over 5% now. Gold pays nothing, so some money moves from gold to bonds.",
+     "direction": "down",
+     "weight": 7,
+     "strength": 3
+    },
+    {
+     "title": "Iran strike talk returns",
+     "sub": "Reports: US weighs new strikes on Iran",
+     "why": "War risk can lift gold as a safe place. But this year it lifted oil and the dollar more than gold. Gold rose 0.9% on Dec 31.",
+     "direction": "mixed",
+     "weight": 6,
+     "strength": 2
+    },
+    {
+     "title": "US inflation still hot",
+     "sub": "November PCE 3.8%, core 3.4%",
+     "why": "Prices rose more than forecast in November. That backs more Fed hikes, which weighs on gold.",
+     "direction": "down",
+     "weight": 5,
+     "strength": 2
+    },
+    {
+     "title": "Oil jump feeds inflation fear",
+     "sub": "WTI $80.87, +5.9% (Brent $90.33)",
+     "why": "Oil jumped on Dec 31. Dearer oil lifts inflation worries, and that points to a tougher Fed. That is bad for gold.",
+     "direction": "down",
+     "weight": 5,
+     "strength": 2
+    },
+    {
+     "title": "Central banks keep buying",
+     "sub": "321 tonnes in Q3, up 42% on the year",
+     "why": "Central banks still add gold. China bought for the 25th month in a row. This steady buying supports the price.",
+     "direction": "up",
+     "weight": 5,
+     "strength": 2
+    },
+    {
+     "title": "Gold funds: flows mixed",
+     "sub": "November outflow $1.6bn; mid-December inflow",
+     "why": "Gold funds lost $1.6bn in November after four months of inflows. The week to Dec 18 saw $712m come back.",
+     "direction": "mixed",
+     "weight": 3,
+     "strength": 1
+    },
+    {
+     "title": "Thin holiday trading",
+     "sub": "US markets closed on Jan 1",
+     "why": "Few traders are at work. Gold bounced from a five-week low near $3,513, but moves in a thin market can mislead.",
+     "direction": "mixed",
+     "weight": 3,
+     "strength": 1
+    }
+   ]
+  },
+  "BTC": {
+   "updated": "2027-01-01T14:48:51+01:00",
+   "direction": "down",
+   "red_share": 81,
+   "price": "$49,214",
+   "change": "-1.5%",
+   "note": "Updated before the US open",
+   "gauges": [
+    {
+     "label": "Fear & Greed",
+     "value": "19",
+     "text": "extreme fear"
+    }
+   ],
+   "themes": [
+    {
+     "title": "Fed points to more hikes",
+     "sub": "85% odds of a January hike (CME FedWatch)",
+     "why": "Fed minutes: almost all officials expect more rate rises in 2027. Higher rates pull money away from risky assets like bitcoin.",
+     "direction": "down",
+     "weight": 8,
+     "strength": 3
+    },
+    {
+     "title": "Short squeeze fades",
+     "sub": "About $420M liquidated, over 80% shorts",
+     "why": "Bitcoin jumped to about $51,500 as short sellers were forced out. Then it fell back under $50,000. The push from the squeeze is gone.",
+     "direction": "mixed",
+     "weight": 7,
+     "strength": 3
+    },
+    {
+     "title": "Dollar and yields high",
+     "sub": "DXY above 107, 10-year yield above 5%",
+     "why": "A strong dollar and bonds that pay 5% make bitcoin less attractive. Both stayed high into the new year.",
+     "direction": "down",
+     "weight": 6,
+     "strength": 3
+    },
+    {
+     "title": "Quantum fix makes progress",
+     "sub": "Bitcoin proposal revised on Dec 30",
+     "why": "Developers moved closer to a plan to protect bitcoin from quantum computers. This news helped the rally above $50,000.",
+     "direction": "up",
+     "weight": 6,
+     "strength": 2
+    },
+    {
+     "title": "ETF flows small and mixed",
+     "sub": "Dec 30: +$53.2M; Dec 29: -$12.7M",
+     "why": "US spot bitcoin funds took in a little money on Dec 30 after a small outflow. December as a whole saw about $1.5bn leave.",
+     "direction": "mixed",
+     "weight": 6,
+     "strength": 2
+    },
+    {
+     "title": "Iran risk and oil jump",
+     "sub": "Oil up about 6% on Iran strike reports",
+     "why": "Reports of possible US strikes on Iran pushed oil up. That raises inflation worries and hurts risk assets like bitcoin.",
+     "direction": "down",
+     "weight": 5,
+     "strength": 2
+    },
+    {
+     "title": "Mood: extreme fear",
+     "sub": "Fear & Greed 19, up from 10",
+     "why": "Traders are still very fearful, but a little less than the day before. Fear can mean more selling, or a market near a low.",
+     "direction": "mixed",
+     "weight": 4,
+     "strength": 1
+    },
+    {
+     "title": "Stocks fell before holiday",
+     "sub": "S&P 500 -0.8% on Dec 30",
+     "why": "US stocks fell after the Fed minutes. Bitcoin often follows stocks when investors cut risk. US markets are closed on Jan 1.",
+     "direction": "down",
+     "weight": 4,
+     "strength": 2
+    },
+    {
+     "title": "Bittensor hack hits mood",
+     "sub": "About $37-39M of TAO tokens drained",
+     "why": "A hack on the Bittensor network on Dec 30 halted that chain. It is not bitcoin, but hacks hurt trust in crypto.",
+     "direction": "down",
+     "weight": 3,
+     "strength": 1
+    }
+   ]
+  },
+  "OIL": {
+   "updated": "2027-01-01T14:48:51+01:00",
+   "direction": "mixed",
+   "red_share": 48,
+   "price": "WTI $80.9",
+   "change": "+5.9%",
+   "note": "Updated before the US open",
+   "gauges": [
+    {
+     "label": "US oil stocks (week)",
+     "value": "+5.0M barrels",
+     "text": "more oil in storage"
+    },
+    {
+     "label": "Brent minus WTI",
+     "value": "$9.5",
+     "text": ""
+    }
+   ],
+   "themes": [
+    {
+     "title": "Iran strike talk returns",
+     "sub": "Reports: US weighs new strikes on Iran",
+     "why": "Reports say the US president is weighing new strikes on Iran. No decision yet. WTI jumped about 6% on Dec 31 on fear for supply.",
+     "direction": "up",
+     "weight": 10,
+     "strength": 4
+    },
+    {
+     "title": "Attacks on Saudi sites, tankers",
+     "sub": "Houthis claim hits; tankers burn near Hormuz",
+     "why": "Houthis say they hit Saudi energy sites, with a pumping station near Yanbu. Tankers were on fire near Hormuz. Less safe supply lifts WTI.",
+     "direction": "up",
+     "weight": 9,
+     "strength": 4
+    },
+    {
+     "title": "US oil stocks rise 5M",
+     "sub": "Week to Dec 25: +5.0M to 428.3M barrels",
+     "why": "US crude stocks rose when a fall was expected. More oil in storage means supply is ahead of demand. That weighs on WTI.",
+     "direction": "down",
+     "weight": 6,
+     "strength": 3
+    },
+    {
+     "title": "Surplus seen in 2027",
+     "sub": "About 2.5M barrels a day too much",
+     "why": "Analysts expect more oil than the world needs in 2027. A Reuters poll sees WTI at $76.90 on average, below the price now.",
+     "direction": "down",
+     "weight": 6,
+     "strength": 2
+    },
+    {
+     "title": "US output stays high",
+     "sub": "About 14.2M barrels a day",
+     "why": "US producers pump close to record amounts. High US supply limits how far WTI can rise.",
+     "direction": "down",
+     "weight": 4,
+     "strength": 2
+    },
+    {
+     "title": "Strong dollar, Fed hikes",
+     "sub": "DXY 107.45; January hike odds 85%",
+     "why": "A strong dollar makes oil cost more outside the US. More Fed hikes can slow demand. Both weigh a little on WTI.",
+     "direction": "down",
+     "weight": 4,
+     "strength": 2
+    },
+    {
+     "title": "OPEC+ holds output steady",
+     "sub": "Seven producers kept December output flat",
+     "why": "The group has kept output steady. That neither adds nor removes oil for now. The next quota decision is the thing to watch.",
+     "direction": "mixed",
+     "weight": 3,
+     "strength": 1
+    },
+    {
+     "title": "US emergency reserve low",
+     "sub": "Strategic reserve at a record low",
+     "why": "The US has less spare oil to release if supply is cut. That leaves less of a cushion and supports WTI in a shock.",
+     "direction": "up",
+     "weight": 3,
+     "strength": 1
+    },
+    {
+     "title": "Thin holiday trading",
+     "sub": "US markets closed Jan 1; EIA data Jan 6",
+     "why": "Few traders are at work, so moves can be large and may not last. The next US stocks report is on Wednesday Jan 6.",
+     "direction": "mixed",
+     "weight": 3,
+     "strength": 1
+    }
+   ]
+  }
+ }
+}
