@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T12:59:33+01:00",
+ "updated": "2027-01-01T13:38:45+01:00",
  "source": "DailyForex",
  "articles": [
   {
@@ -147,7 +147,7 @@
    "date": "2026-12-31",
    "time": "07:15",
    "kind": "Daily forecast",
-   "view": "neutral",
+   "view": "bearish",
    "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/gold-forecast-31-december-2026/253359",
    "main": [
     "The writer sees gold in a downtrend, near $3,550.",
